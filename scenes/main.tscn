@@ -25,13 +25,32 @@ tile_map_data = PackedByteArray("AAD//wAAAAAJAAIAAAD//wEAAAAJAAIAAAD//wMAAAAJAAI
 tile_set = ExtResource("1_tbgi4")
 
 [node name="EnemySpawnManager1" parent="." unique_id=2127556284 instance=ExtResource("6_tefeu")]
-enemies_to_spawn = 10
-spawn_frequency_min = 0.5
-spawn_frequency_max = 2.0
+enemies_to_spawn = 1
+spawn_frequency_min = 1.0
+spawn_frequency_max = 1.5
 enemy_scenes = ["res://scenes/enemy_eyeball_bat.tscn"]
 
 [node name="EnemySpawnPoint" parent="EnemySpawnManager1" unique_id=1106278295 instance=ExtResource("7_o6xl0")]
 position = Vector2(707, 100)
+
+[node name="EnemySpawnManager2" parent="." unique_id=1915097724 instance=ExtResource("6_tefeu")]
+spawn_frequency_max = 4.5
+enemy_scenes = ["res://scenes/enemy_eyeball_bat.tscn"]
+
+[node name="EnemySpawnPoint" parent="EnemySpawnManager2" unique_id=2072607711 instance=ExtResource("7_o6xl0")]
+position = Vector2(1395, 205)
+
+[node name="EnemySpawnPoint2" parent="EnemySpawnManager2" unique_id=1648549044 instance=ExtResource("7_o6xl0")]
+position = Vector2(1710, 205)
+
+[node name="EnemySpawnPoint3" parent="EnemySpawnManager2" unique_id=759461288 instance=ExtResource("7_o6xl0")]
+position = Vector2(2000, 205)
+
+[node name="EnemySpawnPoint4" parent="EnemySpawnManager2" unique_id=1059428854 instance=ExtResource("7_o6xl0")]
+position = Vector2(1876, 443)
+
+[node name="EnemySpawnPoint5" parent="EnemySpawnManager2" unique_id=1502794607 instance=ExtResource("7_o6xl0")]
+position = Vector2(1558, 443)
 
 [node name="Button" parent="." unique_id=1981628097 node_paths=PackedStringArray("door") instance=ExtResource("9_85g3d")]
 position = Vector2(1100.0001, 194.00002)

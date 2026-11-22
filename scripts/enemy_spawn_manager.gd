@@ -19,11 +19,12 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if enemies_to_spawn > 0:
 		if spawn_time <= 0:
+			spawn_time = randf_range(spawn_frequency_min, spawn_frequency_max)
 			var spawner = spawners[randi_range(0, spawners.size() - 1)]
+			print("Attempting at:", spawner, "occupied:", spawner.occupied)
 			if spawner.occupied == false:
 				var enemy_scene = enemy_scenes[randi_range(0, enemy_scenes.size() - 1)]
 				spawner.spawn_enemy(enemy_scene)
 				enemies_to_spawn -= 1
-			spawn_time = randf_range(spawn_frequency_min, spawn_frequency_max)
 	
 	spawn_time -= delta

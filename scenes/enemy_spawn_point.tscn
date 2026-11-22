@@ -3,8 +3,6 @@
 [ext_resource type="Script" uid="uid://bgcvjor2y6yiv" path="res://scripts/enemy_spawn_point.gd" id="1_pkfxy"]
 [ext_resource type="Texture2D" uid="uid://b307xvy3duvj3" path="res://assets/sprites/sprite_portal_opening.png" id="2_3taro"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_7ksya"]
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_3taro"]
 atlas = ExtResource("2_3taro")
 region = Rect2(256, 0, 32, 32)
@@ -126,15 +124,8 @@ animations = [{
 [node name="EnemySpawnPoint" type="Node2D" unique_id=1106278295]
 script = ExtResource("1_pkfxy")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1564373657]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=739343781]
-shape = SubResource("CircleShape2D_7ksya")
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1147924701]
 visible = false
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_7ksya")
 animation = &"closing"
-
-[connection signal="area_exited" from="Area2D" to="." method="_on_area_exited"]
