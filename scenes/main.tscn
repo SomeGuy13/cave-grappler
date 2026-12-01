@@ -113,7 +113,6 @@ centered = false
 [node name="Room 1" type="Node" parent="." unique_id=1662760739]
 
 [node name="EnemySpawnManager1" parent="Room 1" unique_id=2127556284 instance=ExtResource("6_tefeu")]
-process_mode = 4
 enemies_to_spawn = 1
 spawn_frequency_min = 1.0
 spawn_frequency_max = 1.5
