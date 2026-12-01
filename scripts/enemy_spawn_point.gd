@@ -19,7 +19,6 @@ func spawn_enemy(scene: String):
 	sprite.play("closing")
 	await sprite.animation_finished
 	sprite.visible = false
-	print("occupied is: ", occupied)
 
 func _process(delta):
 	if enemy_child == null:
