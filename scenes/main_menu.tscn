@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://bso6ul0pi760n"]
 
 [ext_resource type="Script" uid="uid://broopfpv210sb" path="res://scripts/play_button.gd" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://babmonnuvwdjd" path="res://assets/sprites/background_cave_1.png" id="2_wu84c"]
+[ext_resource type="Texture2D" uid="uid://dg64uqy7810xn" path="res://assets/sprites/background_cave_2.png" id="3_8ln24"]
+[ext_resource type="Texture2D" uid="uid://dp1x5fh4qtbjh" path="res://assets/sprites/background_cave_3.png" id="4_rtw2f"]
 
 [node name="MainMenu" type="Control" unique_id=268965770]
 layout_mode = 3
@@ -34,5 +37,47 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Play"
 script = ExtResource("1_l6cm7")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1230697653]
+position = Vector2(578, 339)
+
+[node name="Background" type="Node2D" parent="Camera2D" unique_id=86811164]
+position = Vector2(-578, -339)
+
+[node name="BackgroundLayer1" type="Parallax2D" parent="Camera2D/Background" unique_id=990484893]
+scroll_scale = Vector2(0.95, 0.95)
+repeat_size = Vector2(3600, 0)
+autoscroll = Vector2(-10, 0)
+repeat_times = 8
+
+[node name="Sprite2D" type="Sprite2D" parent="Camera2D/Background/BackgroundLayer1" unique_id=854992378]
+z_index = -20
+scale = Vector2(5, 5)
+texture = ExtResource("2_wu84c")
+centered = false
+
+[node name="BackgroundLayer2" type="Parallax2D" parent="Camera2D/Background" unique_id=1011077722]
+scroll_scale = Vector2(0.9, 0.9)
+repeat_size = Vector2(3600, 0)
+autoscroll = Vector2(-15, 0)
+repeat_times = 8
+
+[node name="Sprite2D" type="Sprite2D" parent="Camera2D/Background/BackgroundLayer2" unique_id=970817085]
+z_index = -20
+scale = Vector2(5, 5)
+texture = ExtResource("3_8ln24")
+centered = false
+
+[node name="BackgroundLayer3" type="Parallax2D" parent="Camera2D/Background" unique_id=712701791]
+scroll_scale = Vector2(0.8, 0.8)
+repeat_size = Vector2(3600, 0)
+autoscroll = Vector2(-30, 0)
+repeat_times = 8
+
+[node name="Sprite2D" type="Sprite2D" parent="Camera2D/Background/BackgroundLayer3" unique_id=441240519]
+z_index = -20
+scale = Vector2(5, 5)
+texture = ExtResource("4_rtw2f")
+centered = false
 
 [connection signal="button_down" from="VBoxContainer/Button" to="VBoxContainer/Button" method="_on_button_down"]
