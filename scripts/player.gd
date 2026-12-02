@@ -24,6 +24,7 @@ const JUMP_VELOCITY = -500.0
 @export var death_wait_time = 1
 @export var knockback_strength = 150
 @export var lava_layer: TileMapLayer
+@export var respawn_position: Vector2
 
 func _physics_process(delta: float) -> void:
 	if !dead:
@@ -126,12 +127,20 @@ func die():
 	attack_shape.disabled = true
 	await get_tree().create_timer(death_wait_time).timeout
 	if get_tree() != null:
-		get_tree().reload_current_scene()
+		print(respawn_position)
+		position = respawn_position
+		attack_shape.disabled = false
+		dead = false
+		rotation = 0
 
 func _on_detection_area_entered(area: Area2D) -> void:
 	if area is Area2D:
 		if area.get_collision_layer_value(5): # Spikes Layer
 			die()
+	if area.get_parent().is_in_group("Checkpoint"):
+		respawn_position = area.get_parent().position
+	
+	print(area.name)
 
 func _on_attack_box_entered(area: Area2D) -> void:
 	if area.is_in_group("Enemy"):
@@ -144,5 +153,4 @@ func _on_attack_box_entered(area: Area2D) -> void:
 			enemy.apply_knockback(position, knockback_strength)
 
 func _on_hurt_box_body_entered(body: Node2D) -> void:
-	print(body.name)
 	die()

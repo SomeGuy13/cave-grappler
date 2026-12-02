@@ -127,8 +127,8 @@ texture = ExtResource("3_qhqgy")
 texture_mode = 2
 
 [node name="PlayerDetectionArea" type="Area2D" parent="." unique_id=1011572477 groups=["Player"]]
-collision_layer = 16408
-collision_mask = 16408
+collision_layer = 18456
+collision_mask = 18456
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetectionArea" unique_id=1639532177 groups=["Player"]]
 position = Vector2(0, 1)
