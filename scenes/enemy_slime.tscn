@@ -73,7 +73,6 @@ script = ExtResource("1_khk2i")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1052186717 groups=["Enemy"]]
 sprite_frames = SubResource("SpriteFrames_7ksya")
-animation = &"die"
 
 [node name="WallDetector" type="Area2D" parent="." unique_id=308902873 groups=["Enemy"]]
 

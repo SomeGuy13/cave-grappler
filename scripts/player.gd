@@ -23,6 +23,7 @@ const JUMP_VELOCITY = -500.0
 @export var gravity_multiplyer = 2.5
 @export var death_wait_time = 1
 @export var knockback_strength = 150
+@export var lava_layer: TileMapLayer
 
 func _physics_process(delta: float) -> void:
 	if !dead:
@@ -141,3 +142,7 @@ func _on_attack_box_entered(area: Area2D) -> void:
 			enemy.apply_knockback(position, knockback_strength + velocity.length() / 100)
 		else:
 			enemy.apply_knockback(position, knockback_strength)
+
+func _on_hurt_box_body_entered(body: Node2D) -> void:
+	print(body.name)
+	die()

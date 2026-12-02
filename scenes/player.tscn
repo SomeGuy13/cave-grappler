@@ -158,3 +158,4 @@ debug_color = Color(0.9960484, 0, 0.20259362, 0.41960785)
 [connection signal="area_entered" from="PlayerDetectionArea" to="." method="_on_detection_area_entered"]
 [connection signal="area_entered" from="AttackBox" to="." method="_on_attack_box_entered"]
 [connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_entered"]
+[connection signal="body_entered" from="HurtBox" to="." method="_on_hurt_box_body_entered"]
