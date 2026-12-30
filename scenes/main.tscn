@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://cvuj4g1t67s4l" path="res://scenes/enemy_slime.tscn" id="9_eb6dy"]
 [ext_resource type="PackedScene" uid="uid://vj8kwixair5k" path="res://scenes/checkpoint.tscn" id="11_ya4ey"]
 [ext_resource type="PackedScene" uid="uid://bkvq0wsor2gjg" path="res://scenes/gem.tscn" id="13_trceg"]
+[ext_resource type="Theme" uid="uid://oqnekh5nni0l" path="res://ui/main_theme.tres" id="14_jkv2x"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_trceg"]
 texture = ExtResource("3_trceg")
@@ -142,7 +143,7 @@ _data = {
 [node name="Node2D" type="Node2D" unique_id=1982333655]
 
 [node name="Player" parent="." unique_id=1378999229 node_paths=PackedStringArray("lava_layer") instance=ExtResource("5_85g3d")]
-position = Vector2(82.00003, 389.00006)
+position = Vector2(78.000015, 379)
 collision_layer = 2
 lava_layer = NodePath("../World/TileMap/LavaLayer")
 respawn_position = Vector2(84, 405)
@@ -218,7 +219,7 @@ camera = NodePath("../../../Camera2D")
 
 [node name="Enemies" type="Node" parent="World/Room 3" unique_id=1812296559]
 
-[node name="EnemySlime" parent="World/Room 3/Enemies" unique_id=1294434211 instance=ExtResource("9_eb6dy")]
+[node name="EnemySlime" parent="World/Room 3/Enemies" unique_id=935137400 instance=ExtResource("9_eb6dy")]
 position = Vector2(2430, 140.00002)
 rotation = 3.1415927
 scale = Vector2(-5, 5)
@@ -458,6 +459,7 @@ offset_right = 20.0
 offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("14_jkv2x")
 script = ExtResource("5_a8y0u")
 animation_player = NodePath("../../World/Room 8/AnimationPlayer")
 

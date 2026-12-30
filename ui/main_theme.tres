@@ -1,0 +1,42 @@
+[gd_resource type="Theme" format=3 uid="uid://oqnekh5nni0l"]
+
+[ext_resource type="FontFile" uid="uid://dug2hdiqcjwrq" path="res://ui/gomarice_rocks.ttf" id="1_g1fjd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_muem4"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(1, 0.65, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbj1t"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(1, 0.5215, 0.00999999, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 18
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g1fjd"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.33, 0.18062001, 0.009899991, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[resource]
+default_font = ExtResource("1_g1fjd")
+Button/styles/hover = SubResource("StyleBoxFlat_muem4")
+Button/styles/normal = SubResource("StyleBoxFlat_jbj1t")
+Button/styles/pressed = SubResource("StyleBoxFlat_g1fjd")
